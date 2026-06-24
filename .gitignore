@@ -1,0 +1,8 @@
+# ignore env
+.env*
+!.env.example
+
+# ignore input or output file
+*.xlsx
+*.xlsx#
+*.txt
